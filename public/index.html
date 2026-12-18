@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中醫診所管理系統 · TCM Clinic Manager</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="layout">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">醫</div>
+      <div>
+        <div class="brand-name">中醫診所管理系統</div>
+        <div class="brand-sub">TCM Clinic Manager</div>
+      </div>
+    </div>
+    <nav id="nav">
+      <a href="#dashboard" data-view="dashboard"><span class="nav-ico">◧</span>總覽 Dashboard</a>
+      <a href="#patients" data-view="patients"><span class="nav-ico">☺</span>病人管理 Patients</a>
+      <a href="#visits" data-view="visits"><span class="nav-ico">✎</span>診間病歷 Case Notes</a>
+      <a href="#procedures" data-view="procedures"><span class="nav-ico">✛</span>療法項目 Procedures</a>
+      <a href="#herbs" data-view="herbs"><span class="nav-ico">❀</span>中藥藥材 Herbs</a>
+      <a href="#invoices" data-view="invoices"><span class="nav-ico">¥</span>帳務 Billing</a>
+      <a href="#reports" data-view="reports"><span class="nav-ico">▤</span>報表 Reports</a>
+    </nav>
+    <div class="sidebar-foot">資料存於本機 clinic.db</div>
+  </aside>
+  <main id="main"><div class="loading">載入中…</div></main>
+</div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="/app.js"></script>
+</body>
+</html>

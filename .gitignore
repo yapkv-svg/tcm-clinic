@@ -1,0 +1,5 @@
+clinic.db
+clinic.db-*
+server.log
+server.pid
+node_modules/
